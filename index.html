@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Laundry Service</title>
+
+<link rel="stylesheet" href="style.css">
+
+<!-- EmailJS -->
+<script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+<script>
+(function(){
+emailjs.init("YOUR_PUBLIC_KEY");   // 🔴 Change this
+})();
+</script>
+
+</head>
+<body>
+
+<!-- 🌸 NAVBAR -->
+<header>
+<nav>
+<h2>LaundryCare</h2>
+
+<ul>
+<li><a href="#home">Home</a></li>
+<li><a href="#services">Services</a></li>
+<li><a href="#booking">Booking</a></li>
+</ul>
+</nav>
+</header>
+
+
+<!-- 🌟 HERO -->
+<section id="home" class="hero">
+<h1>Fresh Clothes, Happy Life</h1>
+<p>Fast, Affordable & Reliable Laundry Service</p>
+<a href="#booking"><button>Book Now</button></a>
+</section>
+
+
+<!-- 🧺 SERVICES -->
+<section id="services" class="services">
+
+<h2>Our Services</h2>
+
+<div class="card-container">
+
+<div class="card">
+<img src="wash.jpg">
+<h3>Washing</h3>
+<p>₹50 per kg</p>
+<button onclick="addToCart('Washing')">Add to Cart</button>
+</div>
+<div class="card">
+<img src="drycleaning.jpg">
+<h3>Dry Cleaning</h3>
+<p>₹80 per item</p>
+<button onclick="addToCart('Dry Cleaning')">Add to Cart</button>
+</div>
+
+<div class="card">
+<img src="iron.jpg">
+<h3>Ironing</h3>
+<p>₹30 per item</p>
+<button onclick="addToCart('Ironing')">Add to Cart</button>
+</div>
+
+<div class="card">
+<img src="service.jpg">
+<h3>Express Service</h3>
+<p>₹120 per kg</p>
+<button onclick="addToCart('Express Service')">Add to Cart</button>
+</div>
+
+</div>
+
+<p id="cartText">Cart: Empty</p>
+
+</section>
+
+
+<!-- 🛒 BOOKING -->
+<section id="booking" class="booking">
+
+<h2>Book Appointment</h2>
+
+<form onsubmit="bookService(event)">
+
+<input type="text" id="name" placeholder="Your Name" required>
+<input type="email" id="email" placeholder="Your Email" required>
+<input type="tel" id="phone" placeholder="Phone Number" required>
+<input type="date" id="date" required>
+<textarea id="address" placeholder="Address" required></textarea>
+
+<button type="submit">Book Now</button>
+
+</form>
+
+</section>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
